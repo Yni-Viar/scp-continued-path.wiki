@@ -1,1 +1,0 @@
-Welcome to SCP: Continued Procedures Dev Wiki!
