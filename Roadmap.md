@@ -4,6 +4,8 @@ Last updated on April 2026.
 
 This list contains features, that will be probably added in next or undetermined versions.
 
+⚠️ Note, that the plan can be changed at any time, planned features can be added or removed.
+
 ## Priority 1 - Next
 
 - [ ] SCP-261
