@@ -19,8 +19,8 @@ This list contains features, that will be probably added in next or undetermined
 
 - [ ] SCP-609
 - [ ] SCP-1032
+- [ ] SCP-2295
 - [ ] SCP-2306
-- [ ] Add different male scientists to the game (if the author of 3d models on SL Blender community allows to use under CC-BY-SA 4.0, as original Pan Janusz)
 
 ## Priority 4
 
@@ -28,6 +28,7 @@ This list contains features, that will be probably added in next or undetermined
 - [ ] Add full in-game story.
 - [ ] SCP-104
 - [ ] SCP-2471 (3d model borrowed from AmbientCG)
+- [ ] Add different male scientists to the game (if the author of 3d models on SL Blender community allows to use under CC-BY-SA 4.0, as original Pan Janusz)
 
 ## Priority 5
 
