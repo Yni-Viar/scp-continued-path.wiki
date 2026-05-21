@@ -9,6 +9,7 @@ This list contains features, that will be probably added in next or undetermined
 ## Priority 1 - Next
 
 - [ ] SCP-609
+- [ ] SCP-1596
 
 ## Priority 2
 
