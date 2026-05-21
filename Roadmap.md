@@ -9,7 +9,6 @@ This list contains features, that will be probably added in next or undetermined
 ## Priority 1 - Next
 
 - [ ] SCP-609
-- [ ] SCP-2471 (3d model borrowed from AmbientCG)
 
 ## Priority 2
 
@@ -23,9 +22,7 @@ This list contains features, that will be probably added in next or undetermined
 
 ## Priority 4
 
-- [ ] Re-add SCP-347 breach event
 - [ ] SCP-104
-- [ ] Add different male scientists to the game (if the author of 3d models on SL Blender community allows to use under CC-BY-SA 4.0, as original Pan Janusz)
 
 ## Priority 5
 
@@ -37,7 +34,7 @@ This list contains features, that will be probably added in next or undetermined
 
 ## Priority 6
 
-- [ ] Add female models for D-Class, Scientists and Guards (needs contribution)
+- [ ] Add variations of models for D-Class, Scientists and Guards (both male and female) (needs contribution)
 - [ ] Add SCP-938 breach event
 - [ ] SCP-001 (by shaggydredlocks) event
 - [ ] SCP-007
