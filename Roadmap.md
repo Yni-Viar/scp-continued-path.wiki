@@ -13,6 +13,8 @@ This list contains features, that will be probably added in next or undetermined
 
 ## Priority 2
 
+- [ ] SCP-1507
+- [ ] SCP-3001
 - [ ] Add full in-game story.
 
 ## Priority 3
