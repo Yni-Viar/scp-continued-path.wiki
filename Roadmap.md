@@ -1,4 +1,4 @@
-Last updated on June 2026.
+Last updated on July 2026.
 
 # SCP: Continued Procedures long-term plan
 
@@ -8,12 +8,12 @@ This list contains features, that will be probably added in next or undetermined
 
 ## Priority 1 - Next
 
-No current tasks.
+- [ ] Rework gameplay and add full in-game story.
+- [ ] Add new Storage Zone
 
 ## Priority 2
 
 - [ ] SCP-609
-- [ ] Add full in-game story.
 - [ ] Add realistic photomode
 
 ## Priority 3
