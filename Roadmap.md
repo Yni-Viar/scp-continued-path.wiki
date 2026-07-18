@@ -16,6 +16,8 @@ This list contains features, that will be probably added in next or undetermined
 
 ## Priority 3
 
+- [ ] SCP-266 reimplementation
+- [ ] SCP-446 implementation
 - [ ] SCP-609
 - [ ] SCP-1615
 - [ ] SCP-1596
