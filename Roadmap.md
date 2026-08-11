@@ -1,4 +1,4 @@
-Last updated on July 2026.
+Last updated on August 2026.
 
 # SCP: Continued Procedures long-term plan (post-10.0)
 
@@ -8,11 +8,14 @@ This list contains features, that will be probably added in next or undetermined
 
 ## Priority 1 - Next
 
-- No priorities.
+- [ ] SCP-737
+- [ ] Plugin API expansion.
 
 ## Priority 2
 
-- [ ] Add realistic photomode
+- [ ] AIC mode.
+- [ ] Map viewer.
+- [ ] \[REDACTED\] DLC
 
 ## Priority 3
 
@@ -21,6 +24,7 @@ This list contains features, that will be probably added in next or undetermined
 - [ ] SCP-609
 - [ ] SCP-1615
 - [ ] SCP-1596
+- [ ] Add realistic photomode
 
 ## Priority 4
 
