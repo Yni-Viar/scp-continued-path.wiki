@@ -1,6 +1,6 @@
 Last updated on August 2026.
 
-# SCP: Continued Procedures long-term plan (post-10.0)
+# SCP: Continued Procedures long-term plan
 
 This list contains features, that will be probably added in next or undetermined versions.
 
@@ -13,13 +13,14 @@ This list contains features, that will be probably added in next or undetermined
 
 ## Priority 2
 
+- [ ] SCP-266 reimplementation
 - [ ] AIC mode.
 - [ ] Map viewer.
 - [ ] \[REDACTED\] DLC
 
 ## Priority 3
 
-- [ ] SCP-266 reimplementation
+- [ ] SCP-938 reimplementation
 - [ ] SCP-446 implementation
 - [ ] SCP-609
 - [ ] SCP-1615
