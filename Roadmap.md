@@ -8,8 +8,7 @@ This list contains features, that will be probably added in next or undetermined
 
 ## Priority 1 - Next
 
-- [ ] SCP-737
-- [ ] Plugin API expansion.
+- [ ] Lightmap rework (requires Godot 4.8) and remove lightmaps in Web builds.
 
 ## Priority 2
 
