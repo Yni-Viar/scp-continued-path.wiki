@@ -1,6 +1,6 @@
 Last updated on October 2026.
 
-# SCP: Continued Procedures long-term plan
+# SCP: Continued Path long-term plan
 
 This list contains features, that will be probably added in next or undetermined versions.
 
