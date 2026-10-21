@@ -9,7 +9,6 @@ This list contains features, that will be probably added in next or undetermined
 ## Priority 1 - Next
 
 - [ ] Lightmap rework (requires Godot 4.8) and remove lightmaps in Web builds.
-- [ ] Remove stale GLTFs from the source code tree, and convert PNGs to open-source WEBP. (probably will do it when Godot 4.8 comes out)
 
 ## Priority 2
 
